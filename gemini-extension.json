@@ -1,0 +1,29 @@
+{
+  "name": "healthy-aging-atlas",
+  "version": "1.0.0",
+  "description": "Read-only Healthy Aging Atlas supplement evidence, verified citations, and Evidence Density Map tools.",
+  "mcpServers": {
+    "healthy-aging-atlas": {
+      "httpUrl": "https://healthyagingatlas.com/api/mcp/?profile=evidence&source=gemini_cli&utm_medium=extension&utm_campaign=haa_integrations_v1",
+      "headers": {
+        "X-HAA-Distribution": "gemini_cli"
+      },
+      "timeout": 60000,
+      "includeTools": [
+        "search_evidence",
+        "get_evidence_summary",
+        "get_citations",
+        "query_evidence_map",
+        "compare_evidence"
+      ],
+      "excludeTools": [
+        "search_supplements",
+        "get_product",
+        "compare_supplements",
+        "get_price_history",
+        "recommend_for_goal"
+      ]
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

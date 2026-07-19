@@ -1,0 +1,20 @@
+{
+  "name": "healthy-aging-atlas",
+  "version": "1.0.0",
+  "releaseChannel": "stable",
+  "requiredRepositoryTopic": "gemini-cli-extension",
+  "manifestAtRepositoryRoot": true,
+  "authentication": "none",
+  "transport": "streamable-http",
+  "privacyPolicy": "https://healthyagingatlas.com/privacy/",
+  "termsOfService": "https://healthyagingatlas.com/terms/",
+  "support": "https://healthyagingatlas.com/developers/",
+  "campaign": "haa_integrations_v1",
+  "source": "gemini_cli",
+  "publishProtected": true,
+  "primaryReferences": [
+    "https://geminicli.com/docs/extensions/reference/",
+    "https://geminicli.com/docs/extensions/releasing/",
+    "https://geminicli.com/docs/tools/mcp-server/"
+  ]
+}
